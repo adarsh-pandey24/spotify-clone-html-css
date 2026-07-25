@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <!-- navbar -->
+
+    <div class="navbar">
+        <div class="nav">
+            <div class="logo1">
+                <i class="fa-brands fa-spotify"></i>
+                <span class="tooltip2">Spotify</span>
+            </div>
+            <div class="logo2">
+                <i class="fa-etch fa-solid fa-house"></i>
+                <span class="tooltip">Home</span>
+            </div>
+            <div class="search-bar">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <span class="tooltip2">Search</span>
+                </div>
+
+                <input type="text" placeholder="What do you want to play?" id="search">
+
+                <div class="divider"></div>
+
+                <div class="browse-icon">
+                    <i class="fa-solid fa-window-restore"></i>
+                    <span class="tooltip2">Browse</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="navigate">
+            <div class="buttons">
+                <button class="btn">Premium</button>
+                <button class="btn">Support</button>
+                <button class="btn">Download</button>
+            </div>
+            <div style="height: 25px; width: 2px; background: white;"></div>
+            <div class="user">
+                <button class="btn2">Install App</button>
+                <button class="btn2">Sign Up</button>
+                <button id="login-btn">Log in</button>
+            </div>
+            
+        </div>
+        
+        <!-- <i class="fa-solid fa-desktop-arrow-down"></i> -->
+    </div>
+
+    <div class="main-section">
+        <!-- sidebar -->
+        <div class="sidebar">
+            <div class="header">
+                <h1 style="font-size: 15px;">Your Library</h1>
+                <button id="create">
+                    <i class="fa-solid fa-plus"></i>
+                    Create
+                </button>
+            </div>
+
+            <div class="Box1">
+                <p style="font-size: 15px; font-weight: bold; margin-bottom: 10px;">Create your first playlist</p>
+                <p style="font-size: 15px; margin-bottom: 15px;">It's easy,we'll help you</p>
+                <button class="Createbtn">Create playlist</button>
+            </div>
+
+            <div class="Box2">
+                <p style="font-size: 15px; font-weight: bold; margin-bottom: 10px;">Let's find some podcasts to follow</p>
+                <p style="font-size: 15px; margin-bottom: 15px;">We’ll keep you updated on new episodes</p>
+                <button class="Createbtn">Browse podcasts</button>
+            </div>
+
+            <div class="side-footer">
+                <a href="#" class="anchor">Legal  </a>
+                <a href="#" class="anchor">Safety & Privacy Center  </a>
+                <a href="#" class="anchor">Privacy Policy  </a>
+                <a href="#" class="anchor">Cookies  </a>
+                <a href="#" class="anchor">About Ads  </a>
+                <a href="#" class="anchor">Accessibility</a>
+                <div style="margin-bottom: 20px;" id="anc">
+                    <a href="#" style="text-decoration: none; color: white; font-size: 12px;">Cookies</a>
+                </div>
+                <button style="background-color: #121212; border-radius: 999px; border: #b3b3b3 1px solid; color: white; padding: 8px 12px; font-size: 13px; font-weight: 600;">
+                    <i class="fa-solid fa-globe" style="color: white; font-size: 15px;"></i>
+                    English
+                </button>
+            </div>
+
+        </div>
+
+        <div class="HeroSection">
+            <div class="songs">
+                <a href="#" style="text-decoration: none; font-size: 24px; color:#ffffff; font-weight: 800; font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif">Trending songs</a>
+                <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3; font-weight: 700;">Show all</a>
+            </div>
+
+            <div class="song-list">
+                <div class="card">
+                    <div class="song" style="margin-bottom: 5px;">
+                        <img src="images/song1.jpg">
+                        <div class="play-button">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                    <a href="#" style="text-decoration: none;font-size: 16px;color: #ffffff; width: 160px; margin-bottom: 8px;">Shree Hanuman Chalisa</a>
+                    <div class="song-info" style="display: flex; width: 160px; flex-wrap: wrap;">
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Hariharan,</a>
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Lalit Sen,</a>
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Chander</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="song" style="margin-bottom: 5px;">
+                        <img src="images/song2.jpg">
+                        <div class="play-button">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                    <a href="#" style="text-decoration: none;font-size: 16px;color: #ffffff; width: 160px; margin-bottom: 8px;">Dai Dai</a>
+                    <div class="song-info" style="display: flex; width: 160px; flex-wrap: wrap;">
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Shakira,</a>
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Burna Boy</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="song" style="margin-bottom: 5px;">
+                        <img src="images/song3.jpg">
+                        <div class="play-button">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                    <a href="#" style="text-decoration: none;font-size: 16px;color: #ffffff; width: 160px; margin-bottom: 8px;">Narak (From "Ishqnama")</a>
+                    <div class="song-info" style="display: flex; width: 160px; flex-wrap: wrap;">
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">B Praak,</a>
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Jaani,</a>
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Jyotica Tangri</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="song" style="margin-bottom: 5px;">
+                        <img src="images/song4.jpg">
+                        <div class="play-button">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                    <a href="#" style="text-decoration: none;font-size: 16px;color: #ffffff; width: 160px; margin-bottom: 8px;">Yeh Awarapan (From "Awarapan 2")</a>
+                    <div class="song-info" style="display: flex; width: 160px; flex-wrap: wrap;">
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Amaal Malik,</a>
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Arijit Singh,</a>
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Rashmi Virag</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="song" style="margin-bottom: 5px;">
+                        <img src="images/song5.jpg">
+                        <div class="play-button">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                    <a href="#" style="text-decoration: none;font-size: 16px;color: #ffffff; width: 160px; margin-bottom: 8px;">Saadda Haq</a>
+                    <div class="song-info" style="display: flex; width: 160px; flex-wrap: wrap;">
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Mohit Chauhan</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="song" style="margin-bottom: 5px;">
+                        <img src="images/song6.jpg">
+                        <div class="play-button">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                    <a href="#" style="text-decoration: none;font-size: 16px;color: #ffffff; width: 160px; margin-bottom: 8px;">Ve Junoon (From "Awarapan 2")</a>
+                    <div class="song-info" style="display: flex; width: 160px; flex-wrap: wrap;">
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Mithoon,</a>
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Sayeed Quadri</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="song" style="margin-bottom: 5px;">
+                        <img src="images/song7.jpg">
+                        <div class="play-button">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                    <a href="#" style="text-decoration: none;font-size: 16px;color: #ffffff; width: 160px; margin-bottom: 8px;">They Don't Care About Us</a>
+                    <div class="song-info" style="display: flex; width: 160px; flex-wrap: wrap;">
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Michael Jackson,</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="song" style="margin-bottom: 5px;">
+                        <img src="images/song8.jpg">
+                        <div class="play-button">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                    <a href="#" style="text-decoration: none;font-size: 16px;color: #ffffff; width: 160px; margin-bottom: 8px;">Taare</a>
+                    <div class="song-info" style="display: flex; width: 160px; flex-wrap: wrap;">
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Farak,</a>
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">10A,</a>
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Saswat Balan,</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="song" style="margin-bottom: 5px;">
+                        <img src="images/song9.jpg">
+                        <div class="play-button">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                    <a href="#" style="text-decoration: none;font-size: 16px;color: #ffffff; width: 160px; margin-bottom: 8px;">Azadi</a>
+                    <div class="song-info" style="display: flex; width: 160px; flex-wrap: wrap;">
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Dub Sharma,</a>
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Divine</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="song" style="margin-bottom: 5px;">
+                        <img src="images/song10.jpg">
+                        <div class="play-button">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                    <a href="#" style="text-decoration: none;font-size: 16px;color: #ffffff; width: 160px; margin-bottom: 8px;">Azadi</a>
+                    <div class="song-info" style="display: flex; width: 160px; flex-wrap: wrap;">
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Dub Sharma,</a>
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Divine</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="song" style="margin-bottom: 5px;">
+                        <img src="images/song11.jpg">
+                        <div class="play-button">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                    <a href="#" style="text-decoration: none;font-size: 16px;color: #ffffff; width: 160px; margin-bottom: 8px;">Azadi</a>
+                    <div class="song-info" style="display: flex; width: 160px; flex-wrap: wrap;">
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Dub Sharma,</a>
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Divine</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="song" style="margin-bottom: 5px;">
+                        <img src="images/song12.jpg">
+                        <div class="play-button">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                    <a href="#" style="text-decoration: none;font-size: 16px;color: #ffffff; width: 160px; margin-bottom: 8px;">Azadi</a>
+                    <div class="song-info" style="display: flex; width: 160px; flex-wrap: wrap;">
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Dub Sharma,</a>
+                        <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3;">Divine</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="songs">
+                <a href="#" style="text-decoration: none; font-size: 24px; color:#ffffff; font-weight: 800; font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif">Popular artists</a>
+                <a href="#" style="text-decoration: none; font-size: 14px; color: #b3b3b3; font-weight: 700;">Show all</a>
+            </div>
+
+            <div class="artists">
+                <div class="cards2" style="display: flex; flex-direction: column;">
+                    <img src="artists/artist6.jpg">
+                    <div class="play-button2">
+                        <i class="fa-solid fa-play"></i>
+                    </div>
+                    <a href="#" style="text-decoration: none;font-size: 15px;color: #ffffff; width: 160px; margin-bottom: 8px; font-weight: 500;">Pritam</a>
+                    <p style="font-size: 13px; color: #b3b3b3; font-weight: 700;">Artist</p>
+                </div>
+
+                <div class="cards2" style="display: flex; flex-direction: column;">
+                    <img src="artists/artist8.jpg">
+                    <div class="play-button2">
+                        <i class="fa-solid fa-play"></i>
+                    </div>
+                    <a href="#" style="text-decoration: none;font-size: 15px;color: #ffffff; width: 160px; margin-bottom: 8px; font-weight: 500;">A.R. Rahman</a>
+                    <p style="font-size: 13px; color: #b3b3b3; font-weight: 700;">Artist</p>
+                </div>
+
+                <div class="cards2" style="display: flex; flex-direction: column;">
+                    <img src="artists/artist1.jpg">
+                    <div class="play-button2">
+                        <i class="fa-solid fa-play"></i>
+                    </div>
+                    <a href="#" style="text-decoration: none;font-size: 15px;color: #ffffff; width: 160px; margin-bottom: 8px; font-weight: 500;">Udit Narayan</a>
+                    <p style="font-size: 13px; color: #b3b3b3; font-weight: 700;">Artist</p>
+                </div>
+
+                <div class="cards2" style="display: flex; flex-direction: column;">
+                    <img src="artists/artist3.jpg">
+                    <div class="play-button2">
+                        <i class="fa-solid fa-play"></i>
+                    </div>
+                    <a href="#" style="text-decoration: none;font-size: 15px;color: #ffffff; width: 160px; margin-bottom: 8px; font-weight: 500;">Arijit Singh</a>
+                    <p style="font-size: 13px; color: #b3b3b3; font-weight: 700;">Artist</p>
+                </div>
+
+                <div class="cards2" style="display: flex; flex-direction: column;">
+                    <img src="artists/artist4.jpg">
+                    <div class="play-button2">
+                        <i class="fa-solid fa-play"></i>
+                    </div>
+                    <a href="#" style="text-decoration: none;font-size: 15px;color: #ffffff; width: 160px; margin-bottom: 8px; font-weight: 500;">Shreya Ghoshal</a>
+                    <p style="font-size: 13px; color: #b3b3b3; font-weight: 700;">Artist</p>
+                </div>
+
+                <div class="cards2" style="display: flex; flex-direction: column;">
+                    <img src="artists/artist5.jpg">
+                    <div class="play-button2">
+                        <i class="fa-solid fa-play"></i>
+                    </div>
+                    <a href="#" style="text-decoration: none;font-size: 15px;color: #ffffff; width: 160px; margin-bottom: 8px; font-weight: 500;">Atif Aslam</a>
+                    <p style="font-size: 13px; color: #b3b3b3; font-weight: 700;">Artist</p>
+                </div>
+
+                <div class="cards2" style="display: flex; flex-direction: column;">
+                    <img src="artists/artist7.jpg">
+                    <div class="play-button2">
+                        <i class="fa-solid fa-play"></i>
+                    </div>
+                    <a href="#" style="text-decoration: none;font-size: 15px;color: #ffffff; width: 160px; margin-bottom: 8px; font-weight: 500;">Sachin - Jigar</a>
+                    <p style="font-size: 13px; color: #b3b3b3; font-weight: 700;">Artist</p>
+                </div>
+
+                <div class="cards2" style="display: flex; flex-direction: column;">
+                    <img src="artists/artist2.jpg">
+                    <div class="play-button2">
+                        <i class="fa-solid fa-play"></i>
+                    </div>
+                    <a href="#" style="text-decoration: none;font-size: 15px;color: #ffffff; width: 160px; margin-bottom: 8px; font-weight: 500;">Yo Yo Honey Singh</a>
+                    <p style="font-size: 13px; color: #b3b3b3; font-weight: 700;">Artist</p>
+                </div>
+
+                <div class="cards2" style="display: flex; flex-direction: column;">
+                    <img src="artists/artist9.jpg">
+                    <div class="play-button2">
+                        <i class="fa-solid fa-play"></i>
+                    </div>
+                    <a href="#" style="text-decoration: none;font-size: 15px;color: #ffffff; width: 160px; margin-bottom: 8px; font-weight: 500;">Vishal - Shekhar</a>
+                    <p style="font-size: 13px; color: #b3b3b3; font-weight: 700;">Artist</p>
+                </div>
+            </div>
+
+            <div style="height: 1px; width: 100%; background-color: #1f1f1f; margin-bottom: 50px;"></div>
+            <div style="display: flex; gap: 80px; margin-bottom: 60px;" class="main-div">
+                <div style="display: flex; flex-direction: column; gap: 10px;">
+                    <p class="top">Company</p>
+                    <a href="#">About</a>
+                    <a href="#">Jobs</a>
+                    <a href="#">For the Record</a>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 10px;">
+                    <p class="top">Communities</p>
+                    <a href="#">For Artists</a>
+                    <a href="#">Developers</a>
+                    <a href="#">Advertising</a>
+                    <a href="#">Investors</a>
+                    <a href="#">Vendors</a>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 10px;">
+                    <p class="top">Useful Links</p>
+                    <a href="#">Support</a>
+                    <a href="#">Free Mobile App</a>
+                    <a href="#">Popular By Country</a>
+                    <a href="#">Top Song Lyrics</a>
+                    <a href="#">Import Your Music</a>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 10px;">
+                    <p class="top">Spotify Plans</p>
+                    <a href="#">Premium Standard</a>
+                    <a href="#">Premium Music</a>
+                    <a href="#">Premium Students</a>
+                    <a href="#">Spotify Free</a>
+                </div>
+                <div style="display: flex; flex-direction: row; gap: 20px;">
+                    <a href="#" title="Instagram" class="social"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" title="Twitter" class="social"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" title="Facebook" class="social"><i class="fa-brands fa-facebook"></i></a>
+                </div>
+            </div>
+            <div style="height: 1px; width: 100%; background-color: #1f1f1f;"></div>
+        </div>
+    </div>
+    <div class="footer">
+        <div>
+            <p style="font-size: 14px; margin-bottom: 5px; font-weight: 700;">Preview of Spotify</p>
+            <p style="font-size: 16px;" >Sign up to get unlimited songs and podcasts with occasional ads. No credit card needed.</p>
+        </div>
+        <button class="Createbtn" style="padding-top: 16px; padding-bottom: 16px; padding-left: 25px; padding-right: 25px; font-size: 15px;">Sign up for free</button>
+    </div> 
+
+    
+</body>
+</html>
